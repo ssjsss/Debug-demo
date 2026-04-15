@@ -1,0 +1,9 @@
+2026-04-15 14:26:02,456 - INFO - Processing email domain query
+2026-04-15 14:26:02,457 - INFO - Fetching user with id=1
+2026-04-15 14:26:02,458 - ERROR - Failed to extract email domain
+Traceback (most recent call last):
+  File "src/demo_service/repository.py", line 62, in get_user_email_domain
+    return user.email_address.split("@")[1]  # type: ignore[attr-defined]
+           ^^^^^^^^^^^^^^^^
+AttributeError: 'User' object has no attribute 'email_address'
+2026-04-15 14:26:02,459 - INFO - Request failed with status 500

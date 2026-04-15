@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+src/demo_service/__init__.py
+src/demo_service/app.py
+src/demo_service/models.py
+src/demo_service/profile_service.py
+src/demo_service/repository.py
+src/demo_service/service.py
+src/demo_user_service.egg-info/PKG-INFO
+src/demo_user_service.egg-info/SOURCES.txt
+src/demo_user_service.egg-info/dependency_links.txt
+src/demo_user_service.egg-info/requires.txt
+src/demo_user_service.egg-info/top_level.txt
+tests/test_profile_service.py
+tests/test_repository.py
+tests/test_service.py
